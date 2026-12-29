@@ -117,7 +117,7 @@ new_records`. See `castle/intel/zach-lecture-lab-MINED.md` for the full
 ## Credit
 
 Concept adapted from [Zach Wilson](https://www.linkedin.com/in/eczachly) (DataExpert.io).
-Frontier port by Sean Collins (`sean@sunlitmoon.online`).
+Frontier port by SMC17.
 
 ## License
 
